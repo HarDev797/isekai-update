@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-29.bin",
-	"catatan": "Rubah Angin lebih kecil dan jauh lebih halus.",
+	"berkas": "isi-30.bin",
+	"catatan": "Teman baru: Rubah Berjubah. Pilih di Pengaturan.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "5c4a7573d4a3a5607534611334a2ce12373392f1b5dc5e647db06f394d3fb7a6",
-	"sidik_isi": "6dbd2c33c4940e705c26fc26fab8934cace0727c63883e1f09d770f18a2b6939",
-	"ukuran": 12639946,
-	"ukuran_isi": 21263364,
-	"versi": 29
+	"sidik": "a08e5074d73895ccdd07cc221046d5f222f1e593458f9e2bcd99124a76d82556",
+	"sidik_isi": "a0dc4a095072ccc7ed1485525b952a910e1ee0dbfef8e195d851909602475e34",
+	"ukuran": 12977216,
+	"ukuran_isi": 21606472,
+	"versi": 30
 }
