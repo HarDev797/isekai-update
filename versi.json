@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-22.bin",
-	"catatan": "Musik baru bernuansa petualangan di kota dan aksi di arena.",
+	"berkas": "isi-23.bin",
+	"catatan": "Musik A Legend Will Rise, hentakan jurus lebih panjang dan menggelegar, suara hentakan lompat.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "5e9d0eecb9fc6a8d5272fd0c689f57b4e1749646e9af752fde70e867a8bf5e96",
-	"sidik_isi": "a659f06abd167d5e4d3914c72bd25124975909cafada43806863fea2d77e57b2",
-	"ukuran": 10913567,
-	"ukuran_isi": 19484552,
-	"versi": 22
+	"sidik": "264fac3bb1ad64cff464fa3e7b4ec06ae2919b1afffcb75de42a356676b22868",
+	"sidik_isi": "86e54392a33ae2415d3d6fe384edebbadc70d7a19bc15435a1643badfb91f692",
+	"ukuran": 12013206,
+	"ukuran_isi": 20597560,
+	"versi": 23
 }
