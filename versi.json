@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-23.bin",
-	"catatan": "Musik A Legend Will Rise, hentakan jurus lebih panjang dan menggelegar, suara hentakan lompat.",
+	"berkas": "isi-24.bin",
+	"catatan": "Suara monster kalah lebih panjang, layar HP lebih bersih tanpa petunjuk keyboard.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "264fac3bb1ad64cff464fa3e7b4ec06ae2919b1afffcb75de42a356676b22868",
-	"sidik_isi": "86e54392a33ae2415d3d6fe384edebbadc70d7a19bc15435a1643badfb91f692",
-	"ukuran": 12013206,
-	"ukuran_isi": 20597560,
-	"versi": 23
+	"sidik": "1d0e8e1ec8e2e7e47fc961f6ee54d7abdd0388fe9236f97640326b26ef97a25a",
+	"sidik_isi": "f093c3c7d13e3102c57bda06f2af0549270f603bb408a1ee9b2acea14acc20a4",
+	"ukuran": 12085988,
+	"ukuran_isi": 20672472,
+	"versi": 24
 }
