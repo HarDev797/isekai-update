@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-26.bin",
-	"catatan": "Monster bersuara saat berjalan dan terbang, gerakan baru dorong batu, ambil kerikil, dan Pusaran Pedang.",
+	"berkas": "isi-27.bin",
+	"catatan": "Portal biru untuk keluar dungeon, sama seperti portal masuknya.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "09ff97858e47fe8ebf904b6fd61a01c322ef590c5e222b5254c13419a3179aa8",
-	"sidik_isi": "b9c5e6efae5a9f1976215532d049f82648771c01f74b14652e7c1492c3676ec6",
-	"ukuran": 12476707,
-	"ukuran_isi": 21092500,
-	"versi": 26
+	"sidik": "2807bcdca8297a7544bbbbc7f95a7fb7c0f392b41e2232990c5019dd19b30bb1",
+	"sidik_isi": "13851da7956ff9a20b57170125d2445379204eaa7b6062d150bb26b5aff140a6",
+	"ukuran": 12475758,
+	"ukuran_isi": 21091604,
+	"versi": 27
 }
