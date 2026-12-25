@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-31.bin",
-	"catatan": "Rubah Berjubah: cahaya lebih halus dan jalannya tidak bergetar.",
+	"berkas": "isi-32.bin",
+	"catatan": "Teman baru: Pengembara. Pilih di Pengaturan.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "82bffb6f4fdfe2dc80cb84d8e0a4694576ff3c7c18d32a939ef4663aef135380",
-	"sidik_isi": "25c5e005cebb78a8430952a576a2eb6376091e9b02955945f3cacef033cdf145",
-	"ukuran": 12977546,
-	"ukuran_isi": 21607016,
-	"versi": 31
+	"sidik": "35c6b8db60df535df0563d9389ed75d9f3c5f57be74f967f7330dd1e140fabee",
+	"sidik_isi": "a76543aecdcd99a7ba430f475f008dc7de69f18f6abf1be1fcfb9355a28b9f25",
+	"ukuran": 13332600,
+	"ukuran_isi": 21967020,
+	"versi": 32
 }
