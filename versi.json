@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-30.bin",
-	"catatan": "Teman baru: Rubah Berjubah. Pilih di Pengaturan.",
+	"berkas": "isi-31.bin",
+	"catatan": "Rubah Berjubah: cahaya lebih halus dan jalannya tidak bergetar.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "a08e5074d73895ccdd07cc221046d5f222f1e593458f9e2bcd99124a76d82556",
-	"sidik_isi": "a0dc4a095072ccc7ed1485525b952a910e1ee0dbfef8e195d851909602475e34",
-	"ukuran": 12977216,
-	"ukuran_isi": 21606472,
-	"versi": 30
+	"sidik": "82bffb6f4fdfe2dc80cb84d8e0a4694576ff3c7c18d32a939ef4663aef135380",
+	"sidik_isi": "25c5e005cebb78a8430952a576a2eb6376091e9b02955945f3cacef033cdf145",
+	"ukuran": 12977546,
+	"ukuran_isi": 21607016,
+	"versi": 31
 }
