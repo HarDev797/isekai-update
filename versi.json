@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-18.bin",
-	"catatan": "Kemajuan sekarang tersimpan otomatis. Ada tombol Kemajuan di kanan atas.",
+	"berkas": "isi-19.bin",
+	"catatan": "Layar judul dan Pengaturan: kualitas gambar, FPS, kecepatan kamera.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "88f6d70d61fa657b2b3a9a55fb17c84819dd7ea17d14e2e9f255497aca5ae4bf",
-	"sidik_isi": "35f790749ab4554c1d6886a364bed42f3c0021f393742a0db6233bc99897c67c",
-	"ukuran": 6035531,
-	"ukuran_isi": 14387128,
-	"versi": 18
+	"sidik": "7796f87dcba4b2db0efd0bbf5f4fef82ba2910045c3353643e77fc172301ca7a",
+	"sidik_isi": "2f6f61f176a57a3a20fa1a47fb9f5311aecafd78e7cddc952439841be7c91c3a",
+	"ukuran": 6047695,
+	"ukuran_isi": 14399712,
+	"versi": 19
 }
