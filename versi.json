@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-33.bin",
-	"catatan": "Arena lebih luas, dengan kamera dari atas.",
+	"berkas": "isi-34.bin",
+	"catatan": "Kamera arena lebih jauh.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "4c9ad38cf0c131da4b6cdd69d5938ee04fb37656495e3f85707e5081fad381fe",
-	"sidik_isi": "d380847babcfffdde166049de16ad4666b2eccb9b9b795d0109ab7c724c3c210",
-	"ukuran": 13337983,
+	"sidik": "c94f8768b0f9a37c25809f8ba35439575476c467ea3b626eaf96bf5d75a85850",
+	"sidik_isi": "141074b74f654a33eeb5be6c4c60c9216b9e8965064d9143bd8a16d6551db46c",
+	"ukuran": 13337987,
 	"ukuran_isi": 21969228,
-	"versi": 33
+	"versi": 34
 }
