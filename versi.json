@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-20.bin",
-	"catatan": "Suara dan musik: langkah, pukulan, monster, jurus. Volume bisa diatur di Pengaturan.",
+	"berkas": "isi-21.bin",
+	"catatan": "Hentakan jurus menggelegar, langkah kaki lebih lembut di kota, suara monster kalah lebih panjang.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "d41cfcc5f3b1ace009569196b5cfab8fd734ec5c54c417cce0d1314e3b32ebf7",
-	"sidik_isi": "f677f345f5702b39c85fe504299dc4ed0a3f6c9829cb5fc68f4c17c41e97168b",
-	"ukuran": 12089463,
-	"ukuran_isi": 20724936,
-	"versi": 20
+	"sidik": "8d01678eafca4d7e85debb60845a3adbaf5db6073f7e31a3e712afd4b325de96",
+	"sidik_isi": "9e262f82c810397b63381094a4a19f882986169522b497f81154acce8e40d367",
+	"ukuran": 12262937,
+	"ukuran_isi": 20917572,
+	"versi": 21
 }
