@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-40.bin",
-	"catatan": "Arena Hall menjadi koloseum besar, ikon Free City yang terlihat dari alun-alun",
+	"berkas": "isi-41.bin",
+	"catatan": "Arena Hall baru: gedung batu berkubah ungu dengan panji, jendela menyala, dan lentera kristal.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "92c45e5b88a78f1bc9a68a5abdf3a26c9ad699e8d2b1746766c6792923ac339d",
-	"sidik_isi": "6f32f5aecd8edd9e1e546de636b3d775cd9a8260c0725fbb2b30905a5693d44f",
-	"ukuran": 15918096,
-	"ukuran_isi": 24561500,
-	"versi": 40
+	"sidik": "dd4984473ef650c3156bc34743fafff997c7a9347e77b8dc1b08562e5e58fe9f",
+	"sidik_isi": "7384a9b3c1bdfe53874c0f572b53fc7df1d90f7e40fe1d948b0b5031279323e9",
+	"ukuran": 18141295,
+	"ukuran_isi": 26992400,
+	"versi": 41
 }
