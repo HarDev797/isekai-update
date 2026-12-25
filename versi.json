@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-37.bin",
-	"catatan": "Lemparan yang dibidik sekarang lurus tepat di garis biru, tidak hilang saat Raka sibuk, dan lingkaran batal dipindah ke kanan atas",
+	"berkas": "isi-38.bin",
+	"catatan": "Dungeon baru: gua bercahaya dengan jalur biru, akar runcing, jamur, kristal dan peti. Bidikan Lempar lebih tepat dan menempel ke monster",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "c1e0ac7cc2b070623957150adadfb7de3f3a60bf35868b536ca3983e98e58e6a",
-	"sidik_isi": "20773b6be57c65ee1873b58de4d43ef1101bcac196ef78082fd04f971fee6840",
-	"ukuran": 13361573,
-	"ukuran_isi": 21998792,
-	"versi": 37
+	"sidik": "84d6b7a778577f259d9bd2f2d5fb28f99510500445e83595ffe38e12fce953fe",
+	"sidik_isi": "74af7818a58859192e966e9311b8993d4eba9dfa901e71eb8506d03691ed2db5",
+	"ukuran": 15892623,
+	"ukuran_isi": 24537860,
+	"versi": 38
 }
