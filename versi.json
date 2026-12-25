@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-38.bin",
-	"catatan": "Dungeon baru: gua bercahaya dengan jalur biru, akar runcing, jamur, kristal dan peti. Bidikan Lempar lebih tepat dan menempel ke monster",
+	"berkas": "isi-39.bin",
+	"catatan": "Pintu Arena Hall terbuka: dalamnya terlihat dari luar dan bebas keluar masuk tanpa memuat. Peti harta di belakang Penjaga Batu berisi 100 Gold",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "84d6b7a778577f259d9bd2f2d5fb28f99510500445e83595ffe38e12fce953fe",
-	"sidik_isi": "74af7818a58859192e966e9311b8993d4eba9dfa901e71eb8506d03691ed2db5",
-	"ukuran": 15892623,
-	"ukuran_isi": 24537860,
-	"versi": 38
+	"sidik": "2c1b9a7ecfb559421586f4d1e4f322cf12abf3ee05022d2162c0873584edd2ae",
+	"sidik_isi": "3bb0ba3bf5d9e378c847264fb5d5d943549131e98d1d73c85ea2059bf834c062",
+	"ukuran": 15905137,
+	"ukuran_isi": 24546344,
+	"versi": 39
 }
