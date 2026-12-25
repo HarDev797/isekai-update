@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-28.bin",
-	"catatan": "Teman baru: Rubah Angin mengikuti Raka ke mana pun.",
+	"berkas": "isi-29.bin",
+	"catatan": "Rubah Angin lebih kecil dan jauh lebih halus.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "58e531d3063bf203c545ce41729d14c0724f4ef5e0f33b02451a67480bb79b1f",
-	"sidik_isi": "48b18e1c149e4320c7f65793b367a4344abb045a671bf4080a317e3f1d315aa9",
-	"ukuran": 12500337,
-	"ukuran_isi": 21116912,
-	"versi": 28
+	"sidik": "5c4a7573d4a3a5607534611334a2ce12373392f1b5dc5e647db06f394d3fb7a6",
+	"sidik_isi": "6dbd2c33c4940e705c26fc26fab8934cace0727c63883e1f09d770f18a2b6939",
+	"ukuran": 12639946,
+	"ukuran_isi": 21263364,
+	"versi": 29
 }
