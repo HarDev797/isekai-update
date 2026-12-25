@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-32.bin",
-	"catatan": "Teman baru: Pengembara. Pilih di Pengaturan.",
+	"berkas": "isi-33.bin",
+	"catatan": "Arena lebih luas, dengan kamera dari atas.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "35c6b8db60df535df0563d9389ed75d9f3c5f57be74f967f7330dd1e140fabee",
-	"sidik_isi": "a76543aecdcd99a7ba430f475f008dc7de69f18f6abf1be1fcfb9355a28b9f25",
-	"ukuran": 13332600,
-	"ukuran_isi": 21967020,
-	"versi": 32
+	"sidik": "4c9ad38cf0c131da4b6cdd69d5938ee04fb37656495e3f85707e5081fad381fe",
+	"sidik_isi": "d380847babcfffdde166049de16ad4666b2eccb9b9b795d0109ab7c724c3c210",
+	"ukuran": 13337983,
+	"ukuran_isi": 21969228,
+	"versi": 33
 }
