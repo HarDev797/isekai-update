@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-35.bin",
-	"catatan": "Arena berisi batu, kayu, peti, tong dan semak.",
+	"berkas": "isi-36.bin",
+	"catatan": "Lantai arena seperti hutan, lebih banyak batu, semak, jamur dan pinus, tombol baru gaya Mobile Legends di semua tempat: tahan lalu geser tombol skill untuk membidik",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "05427771cb072ab731da850a583d36ef825bb4d70dfb1322e0fcc27c3fc583be",
-	"sidik_isi": "c0ff495ae8578250b3020f44180645c2aa841bb0d52e5d2eaa9c3e94ba266502",
-	"ukuran": 13344841,
-	"ukuran_isi": 21979364,
-	"versi": 35
+	"sidik": "51881bd0ecb60f7078149340c923a186b57505b58588cec9df25dd6dc4efb43e",
+	"sidik_isi": "c11a0b20256ad8dc30261ba82260bf6a9ab168a2355c9c063e4721153f9f830a",
+	"ukuran": 13359916,
+	"ukuran_isi": 21997176,
+	"versi": 36
 }
