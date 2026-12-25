@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-21.bin",
-	"catatan": "Hentakan jurus menggelegar, langkah kaki lebih lembut di kota, suara monster kalah lebih panjang.",
+	"berkas": "isi-22.bin",
+	"catatan": "Musik baru bernuansa petualangan di kota dan aksi di arena.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "8d01678eafca4d7e85debb60845a3adbaf5db6073f7e31a3e712afd4b325de96",
-	"sidik_isi": "9e262f82c810397b63381094a4a19f882986169522b497f81154acce8e40d367",
-	"ukuran": 12262937,
-	"ukuran_isi": 20917572,
-	"versi": 21
+	"sidik": "5e9d0eecb9fc6a8d5272fd0c689f57b4e1749646e9af752fde70e867a8bf5e96",
+	"sidik_isi": "a659f06abd167d5e4d3914c72bd25124975909cafada43806863fea2d77e57b2",
+	"ukuran": 10913567,
+	"ukuran_isi": 19484552,
+	"versi": 22
 }
