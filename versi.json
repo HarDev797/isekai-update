@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-27.bin",
-	"catatan": "Portal biru untuk keluar dungeon, sama seperti portal masuknya.",
+	"berkas": "isi-28.bin",
+	"catatan": "Teman baru: Rubah Angin mengikuti Raka ke mana pun.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "2807bcdca8297a7544bbbbc7f95a7fb7c0f392b41e2232990c5019dd19b30bb1",
-	"sidik_isi": "13851da7956ff9a20b57170125d2445379204eaa7b6062d150bb26b5aff140a6",
-	"ukuran": 12475758,
-	"ukuran_isi": 21091604,
-	"versi": 27
+	"sidik": "58e531d3063bf203c545ce41729d14c0724f4ef5e0f33b02451a67480bb79b1f",
+	"sidik_isi": "48b18e1c149e4320c7f65793b367a4344abb045a671bf4080a317e3f1d315aa9",
+	"ukuran": 12500337,
+	"ukuran_isi": 21116912,
+	"versi": 28
 }
