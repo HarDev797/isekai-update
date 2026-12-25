@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-24.bin",
-	"catatan": "Suara monster kalah lebih panjang, layar HP lebih bersih tanpa petunjuk keyboard.",
+	"berkas": "isi-25.bin",
+	"catatan": "Monster roboh lalu melebur, jendela SYSTEM lebih rapi, Pengaturan di dungeon dan arena.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "1d0e8e1ec8e2e7e47fc961f6ee54d7abdd0388fe9236f97640326b26ef97a25a",
-	"sidik_isi": "f093c3c7d13e3102c57bda06f2af0549270f603bb408a1ee9b2acea14acc20a4",
-	"ukuran": 12085988,
-	"ukuran_isi": 20672472,
-	"versi": 24
+	"sidik": "510ad46accb34e2fc8c66ae0d60b762eaf754d4d5f649a6088f7c04f31eb6b94",
+	"sidik_isi": "a294314deb91dcf5483bda471ae20090b6c875c9930b7293916fc9bc56dd0534",
+	"ukuran": 12097010,
+	"ukuran_isi": 20678348,
+	"versi": 25
 }
