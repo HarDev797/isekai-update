@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-19.bin",
-	"catatan": "Layar judul dan Pengaturan: kualitas gambar, FPS, kecepatan kamera.",
+	"berkas": "isi-20.bin",
+	"catatan": "Suara dan musik: langkah, pukulan, monster, jurus. Volume bisa diatur di Pengaturan.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "7796f87dcba4b2db0efd0bbf5f4fef82ba2910045c3353643e77fc172301ca7a",
-	"sidik_isi": "2f6f61f176a57a3a20fa1a47fb9f5311aecafd78e7cddc952439841be7c91c3a",
-	"ukuran": 6047695,
-	"ukuran_isi": 14399712,
-	"versi": 19
+	"sidik": "d41cfcc5f3b1ace009569196b5cfab8fd734ec5c54c417cce0d1314e3b32ebf7",
+	"sidik_isi": "f677f345f5702b39c85fe504299dc4ed0a3f6c9829cb5fc68f4c17c41e97168b",
+	"ukuran": 12089463,
+	"ukuran_isi": 20724936,
+	"versi": 20
 }
