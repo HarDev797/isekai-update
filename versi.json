@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-43.bin",
-	"catatan": "Raka datang lewat cahaya biru, lalu temui ibu berjubah ungu. Penjual roti punya lapak.",
+	"berkas": "isi-44.bin",
+	"catatan": "Hologram System memandu Raka: level, kekuatan, teman, dan cara main.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "ce74cf202e72f199152f4be5b42f824b8679a9c82fa6d4fa8fb663086b9e45ef",
-	"sidik_isi": "4878b538d2e93d058a780cc02ce2bdb99837b12d01d346e580ae7d5248fe4941",
-	"ukuran": 20763713,
-	"ukuran_isi": 29646348,
-	"versi": 43
+	"sidik": "8df99784a2f23bc82b0a94683447a43bfdf954b71903f914098b1efcddb9fd98",
+	"sidik_isi": "51c1160df01b2ce5641e4418e6d3ed94cd9d1a22d8d75039a873a08f886b88e0",
+	"ukuran": 20772844,
+	"ukuran_isi": 29656640,
+	"versi": 44
 }
