@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-45.bin",
-	"catatan": "Tampilan System baru: layar penuh dan kotak pesan hologram",
+	"berkas": "isi-46.bin",
+	"catatan": "Dua penjaga Arena Hall berpatroli di depan gedung",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "fa98328fa7381bb521fe3354639fb0e8d6943254a1725696d9e5e42bff9ae1e8",
-	"sidik_isi": "4e085ccc2a889491b8dc4dde7cb116a7e1e6961dea8f4b7c345ed52c9808397b",
-	"ukuran": 21605397,
-	"ukuran_isi": 30498512,
-	"versi": 45
+	"sidik": "1cb773c22497e99ed8f8c9e2203689c559e2db4f3152d36727c16f2a1d8d8088",
+	"sidik_isi": "d6c414a24b2be49fef78aa2da2fc8f5d88648518717ed9ed80077e758611463c",
+	"ukuran": 23999756,
+	"ukuran_isi": 32962216,
+	"versi": 46
 }
