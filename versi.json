@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-47.bin",
-	"catatan": "Penjaga Arena Hall baru: bisa diserang, membalas, dan punya jurus",
+	"berkas": "isi-48.bin",
+	"catatan": "Petugas pendaftaran baru di meja Arena Hall",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "7ae9f98c56e6b3ef56c8ac75fbcf29576ee6cea456c37c40839b5ca74e518edf",
-	"sidik_isi": "75bbf1253580758f0851a0d96bb30830841c45de098bdd9c4620e5a160bbad99",
-	"ukuran": 26169912,
-	"ukuran_isi": 35236588,
-	"versi": 47
+	"sidik": "e7592a28fbb80cddd6269a2e6f2b0349ac75e5f722be01c9e3a7e2dd408e6a80",
+	"sidik_isi": "b2777096ff678301bbe037cb7f9c929d501fc4cc9401fa4e4c4127cc1491017f",
+	"ukuran": 29785731,
+	"ukuran_isi": 38874296,
+	"versi": 48
 }
