@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-52.bin",
-	"catatan": "Perbaikan layar berkedip dan tampilan yang jauh lebih ringan.",
+	"berkas": "isi-53.bin",
+	"catatan": "Mode Anti Kedip untuk HP berchip Adreno. Pilih Nyalakan saat ditanya, atau atur di Pengaturan.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "7bf62be56f3612961e7120f49d8262b909d5932564b024beedc0e5f8ddc76c9c",
-	"sidik_isi": "9dea048ad4befc6497aa93efe2634bfda0611b680c62919ea9561071cff2b2c5",
-	"ukuran": 35407822,
-	"ukuran_isi": 46051288,
-	"versi": 52
+	"sidik": "1caabba57dbf7559e9ac82412c86a5876e9ffe4c6275a965dfe211fca4d34206",
+	"sidik_isi": "b54924eb10ca47783d0c9985e4b817f2514927705accc0386258ff98606c6947",
+	"ukuran": 35410430,
+	"ukuran_isi": 46060236,
+	"versi": 53
 }
