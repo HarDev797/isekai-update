@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-46.bin",
-	"catatan": "Dua penjaga Arena Hall berpatroli di depan gedung",
+	"berkas": "isi-47.bin",
+	"catatan": "Penjaga Arena Hall baru: bisa diserang, membalas, dan punya jurus",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "1cb773c22497e99ed8f8c9e2203689c559e2db4f3152d36727c16f2a1d8d8088",
-	"sidik_isi": "d6c414a24b2be49fef78aa2da2fc8f5d88648518717ed9ed80077e758611463c",
-	"ukuran": 23999756,
-	"ukuran_isi": 32962216,
-	"versi": 46
+	"sidik": "7ae9f98c56e6b3ef56c8ac75fbcf29576ee6cea456c37c40839b5ca74e518edf",
+	"sidik_isi": "75bbf1253580758f0851a0d96bb30830841c45de098bdd9c4620e5a160bbad99",
+	"ukuran": 26169912,
+	"ukuran_isi": 35236588,
+	"versi": 47
 }
