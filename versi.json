@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-57.bin",
-	"catatan": "Versi 57: kelelawar terbang rendah, skill lebih cepat siap, bos lebih ringan, pingsan tidak mengulang misi",
+	"berkas": "isi-58.bin",
+	"catatan": "Bos Penjaga Batu baru: tikus raksasa dengan perisai batu berlambang tengkorak yang retak dan pecah saat ditendang.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "1702048f24de23677609fda19ccbf14b4fe9f2b43d23133a79cf0aafc1d62b67",
-	"sidik_isi": "2f9902f176c4dc70e4361184b85a4ffed3b651045423536d2bb8a5832c8c3530",
-	"ukuran": 35430024,
-	"ukuran_isi": 46079772,
-	"versi": 57
+	"sidik": "9375f569728ab7f8d84203598b01d33219326e2cf3ede299d75d46edbecb30b7",
+	"sidik_isi": "3968db241c23802bff066074f747f58a6f8014eccf93ea7e87b016b29a5c3edb",
+	"ukuran": 41584425,
+	"ukuran_isi": 56538060,
+	"versi": 58
 }
