@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-54.bin",
-	"catatan": "Versi 54: layar System melayang di samping Raka, tutorial tombol, mulai level 0, lencana pertama dan memilih kekuatan, dungeon lebih gelap",
+	"berkas": "isi-55.bin",
+	"catatan": "Versi 55: latihan tombol sampai level 1, layar System bisa dikecilkan ke atas layar, pilih skill di dungeon, akhir dungeon level 2",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "d76751a8ac3c39af0a65870c3dac656ae1aee47e814ee9a4ed3845a33d713907",
-	"sidik_isi": "2237ed7d5025da911e2e96cc4e90581fda437d886202b86deabaae5caf2ebe74",
-	"ukuran": 35426602,
-	"ukuran_isi": 46076124,
-	"versi": 54
+	"sidik": "df34505e4920cf08fa34597cd5dbd7044b14cd7acf32add05afed64f146c73f8",
+	"sidik_isi": "a4016fa4b83f33762ab97fbc2c9623d89e13117b4e3320db96b0044ba79795a5",
+	"ukuran": 35429292,
+	"ukuran_isi": 46079068,
+	"versi": 55
 }
