@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-53.bin",
-	"catatan": "Mode Anti Kedip untuk HP berchip Adreno. Pilih Nyalakan saat ditanya, atau atur di Pengaturan.",
+	"berkas": "isi-54.bin",
+	"catatan": "Versi 54: layar System melayang di samping Raka, tutorial tombol, mulai level 0, lencana pertama dan memilih kekuatan, dungeon lebih gelap",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "1caabba57dbf7559e9ac82412c86a5876e9ffe4c6275a965dfe211fca4d34206",
-	"sidik_isi": "b54924eb10ca47783d0c9985e4b817f2514927705accc0386258ff98606c6947",
-	"ukuran": 35410430,
-	"ukuran_isi": 46060236,
-	"versi": 53
+	"sidik": "d76751a8ac3c39af0a65870c3dac656ae1aee47e814ee9a4ed3845a33d713907",
+	"sidik_isi": "2237ed7d5025da911e2e96cc4e90581fda437d886202b86deabaae5caf2ebe74",
+	"ukuran": 35426602,
+	"ukuran_isi": 46076124,
+	"versi": 54
 }
