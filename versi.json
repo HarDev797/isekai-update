@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-44.bin",
-	"catatan": "Hologram System memandu Raka: level, kekuatan, teman, dan cara main.",
+	"berkas": "isi-45.bin",
+	"catatan": "Tampilan System baru: layar penuh dan kotak pesan hologram",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "8df99784a2f23bc82b0a94683447a43bfdf954b71903f914098b1efcddb9fd98",
-	"sidik_isi": "51c1160df01b2ce5641e4418e6d3ed94cd9d1a22d8d75039a873a08f886b88e0",
-	"ukuran": 20772844,
-	"ukuran_isi": 29656640,
-	"versi": 44
+	"sidik": "fa98328fa7381bb521fe3354639fb0e8d6943254a1725696d9e5e42bff9ae1e8",
+	"sidik_isi": "4e085ccc2a889491b8dc4dde7cb116a7e1e6961dea8f4b7c345ed52c9808397b",
+	"ukuran": 21605397,
+	"ukuran_isi": 30498512,
+	"versi": 45
 }
