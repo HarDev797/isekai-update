@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-49.bin",
-	"catatan": "Komandan Arena Hall berpalu besar berjaga di samping gerbang. Kalau Raka membuat kekacauan, prajuritnya maju dulu dan komandan paling akhir.",
+	"berkas": "isi-50.bin",
+	"catatan": "Monster dungeon berwujud baru: tikus berjubah, lendir hijau bermata besar, dan kelelawar ungu.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "74d0d747329eb814bdf53a90380e53e63f31e09da98760fceb260d866eac2ce8",
-	"sidik_isi": "22a01c58c87925ed3d06e1552935ec5bfd42d4e17ff6d53f73aef7ed77bc7c24",
-	"ukuran": 30749206,
-	"ukuran_isi": 40464920,
-	"versi": 49
+	"sidik": "0de2ecb304cc8d7926d18fa604c4284d87c7f500ccc3dcd8d5ebf68bb12e57ac",
+	"sidik_isi": "53e02895a0b95aa79e61156c7a351ecadd545a961ce884938b9725d5d1775e9b",
+	"ukuran": 32687359,
+	"ukuran_isi": 43327820,
+	"versi": 50
 }
