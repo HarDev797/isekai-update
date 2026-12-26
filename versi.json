@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-41.bin",
-	"catatan": "Arena Hall baru: gedung batu berkubah ungu dengan panji, jendela menyala, dan lentera kristal.",
+	"berkas": "isi-42.bin",
+	"catatan": "Cerita Bab 1 dimulai: Raka terbangun di Free City dan ditolong Bu Sari. Dua warga bisa diajak bicara.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "dd4984473ef650c3156bc34743fafff997c7a9347e77b8dc1b08562e5e58fe9f",
-	"sidik_isi": "7384a9b3c1bdfe53874c0f572b53fc7df1d90f7e40fe1d948b0b5031279323e9",
-	"ukuran": 18141295,
-	"ukuran_isi": 26992400,
-	"versi": 41
+	"sidik": "0fce2ad8637376fd120dc5856808f8b6cc7c39cd8f512d28c886c422ba24abf0",
+	"sidik_isi": "24f3cb8c13f6ccef62f9332c97ee16c57895bb831d0c2dc2678028229c5510c1",
+	"ukuran": 20387958,
+	"ukuran_isi": 29258184,
+	"versi": 42
 }
