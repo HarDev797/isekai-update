@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-51.bin",
-	"catatan": "Tampilan layar baru, peta kecil di kanan atas, dan pesan di tengah atas yang bisa ditutup.",
+	"berkas": "isi-52.bin",
+	"catatan": "Perbaikan layar berkedip dan tampilan yang jauh lebih ringan.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "907c5d202b3ca7d18532bc7fb83e3bd0762acff74571ab2cc24491aeb4d81e04",
-	"sidik_isi": "6d07f02e5694df41257fc82f554e726119f75724eeee93bd52a20a5a1776375d",
-	"ukuran": 35400849,
-	"ukuran_isi": 46045012,
-	"versi": 51
+	"sidik": "7bf62be56f3612961e7120f49d8262b909d5932564b024beedc0e5f8ddc76c9c",
+	"sidik_isi": "9dea048ad4befc6497aa93efe2634bfda0611b680c62919ea9561071cff2b2c5",
+	"ukuran": 35407822,
+	"ukuran_isi": 46051288,
+	"versi": 52
 }
