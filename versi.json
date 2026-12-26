@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-55.bin",
-	"catatan": "Versi 55: latihan tombol sampai level 1, layar System bisa dikecilkan ke atas layar, pilih skill di dungeon, akhir dungeon level 2",
+	"berkas": "isi-56.bin",
+	"catatan": "Versi 56: Lempar Batu bisa menjatuhkan Kelelawar Penjaga, batu di depan ruang bos menjelaskan apa yang harus diselesaikan dulu",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "df34505e4920cf08fa34597cd5dbd7044b14cd7acf32add05afed64f146c73f8",
-	"sidik_isi": "a4016fa4b83f33762ab97fbc2c9623d89e13117b4e3320db96b0044ba79795a5",
-	"ukuran": 35429292,
-	"ukuran_isi": 46079068,
-	"versi": 55
+	"sidik": "eed9a249e71af7ea886b222c8395ef360421f2ddcdf0718144c2c3919c9f452e",
+	"sidik_isi": "b5399adfaefc4639816131e737401ee49d5f9dce2df04faea162d385541ce0cd",
+	"ukuran": 35429641,
+	"ukuran_isi": 46079372,
+	"versi": 56
 }
