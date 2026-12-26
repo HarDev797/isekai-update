@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-42.bin",
-	"catatan": "Cerita Bab 1 dimulai: Raka terbangun di Free City dan ditolong Bu Sari. Dua warga bisa diajak bicara.",
+	"berkas": "isi-43.bin",
+	"catatan": "Raka datang lewat cahaya biru, lalu temui ibu berjubah ungu. Penjual roti punya lapak.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "0fce2ad8637376fd120dc5856808f8b6cc7c39cd8f512d28c886c422ba24abf0",
-	"sidik_isi": "24f3cb8c13f6ccef62f9332c97ee16c57895bb831d0c2dc2678028229c5510c1",
-	"ukuran": 20387958,
-	"ukuran_isi": 29258184,
-	"versi": 42
+	"sidik": "ce74cf202e72f199152f4be5b42f824b8679a9c82fa6d4fa8fb663086b9e45ef",
+	"sidik_isi": "4878b538d2e93d058a780cc02ce2bdb99837b12d01d346e580ae7d5248fe4941",
+	"ukuran": 20763713,
+	"ukuran_isi": 29646348,
+	"versi": 43
 }
