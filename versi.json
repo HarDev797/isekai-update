@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-68.bin",
-	"catatan": "Gerbang masuk FREE CITY di ujung jalan jembatan, warnanya seperti Arena Hall",
+	"berkas": "isi-69.bin",
+	"catatan": "Update berikutnya jauh lebih kecil: hanya bagian yang berubah yang diunduh",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "b23877b2e6934cc2c591a7309d41b9e2030f68801c3ec2ff866d74ce2b4f17fd",
-	"sidik_isi": "07e5e4fe336fa9a77b433be8591b5f64f0065b49f65a8eb949b117f47bd40240",
-	"ukuran": 84245550,
-	"ukuran_isi": 105376784,
-	"versi": 68
+	"sidik": "528f95258320301b864abb8e89f2879697e40d88f6e55883224f3b8ff4922536",
+	"sidik_isi": "8eb0c385670a52a089ad3e0ff70abacf2f32c713e24c0eb9532c6734bb99f025",
+	"ukuran": 84252957,
+	"ukuran_isi": 105384668,
+	"versi": 69
 }

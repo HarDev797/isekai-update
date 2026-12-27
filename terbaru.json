@@ -1,0 +1,31 @@
+{
+	"catatan": "Update berikutnya jauh lebih kecil: hanya bagian yang berubah yang diunduh",
+	"dasar_min": 16,
+	"isi_susunan": 123648,
+	"kantong": [
+		{
+			"berkas": "kantong-69-1.bin",
+			"sidik": "7504c74de142187e557757c1df522c74b21626c372af2569da4c9468412e4dec",
+			"ukuran": 25799338,
+			"ukuran_isi": 41696434
+		},
+		{
+			"berkas": "kantong-69-2.bin",
+			"sidik": "962e9276df910e8c06554055f7e8ab75c3d55bd16f1f9df1d9923e0d0a7693de",
+			"ukuran": 36339296,
+			"ukuran_isi": 39347514
+		},
+		{
+			"berkas": "kantong-69-3.bin",
+			"sidik": "34eb0a5c4d79a1ef0eea18770da52ebb33024ab7f1e7c4ba061feb6b1ac29c61",
+			"ukuran": 22094739,
+			"ukuran_isi": 24265696
+		}
+	],
+	"mesin": "4.7.2",
+	"sidik_isi": "8eb0c385670a52a089ad3e0ff70abacf2f32c713e24c0eb9532c6734bb99f025",
+	"sidik_susunan": "2f958b187784211532f5060c6e96033fcb89638834e62cb1b7527d9d7e9ce275",
+	"susunan": "susunan-69.bin",
+	"ukuran_isi": 105384668,
+	"versi": 69
+}
