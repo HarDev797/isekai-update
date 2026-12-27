@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-66.bin",
-	"catatan": "Toko hewan Bardo di gang belakang lapak senjata, dan film pendek Raka menyelamatkan rubah yang menjadi Rekan Takdirnya",
+	"berkas": "isi-67.bin",
+	"catatan": "Toko Bardo pindah ke pinggir jalan berbendera dekat alun-alun, jalannya tetap terbuka",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "fb50fb955a71ca6d404fdc0c475f10ffb440a28e4b34fcf4d2c2bd6b532f6bea",
-	"sidik_isi": "e33c89aae7690dc95540082245222d691c93b950b2bb2e590214a194cbd1948f",
-	"ukuran": 76169955,
-	"ukuran_isi": 94246632,
-	"versi": 66
+	"sidik": "4bdb723d3dd6a566df5f457afee83608b112efc9f45c942052f5c02dadacd333",
+	"sidik_isi": "1a1a4ad7b9bc58a91a8379414e6654a062399270aee45f4748b97867dca1faa4",
+	"ukuran": 76169808,
+	"ukuran_isi": 94246440,
+	"versi": 67
 }
