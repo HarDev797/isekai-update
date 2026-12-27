@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-61.bin",
-	"catatan": "Latihan awal sekarang wajib dan dibantu panah penunjuk. Tulisan di layar lebih singkat, dan latar System serta panel status lebih tembus pandang.",
+	"berkas": "isi-62.bin",
+	"catatan": "Papan nama Arena Hall dan Free City sekarang memakai huruf emas timbul bergaya petualangan.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "147892ead3285b90170b483b056de4122762bcf52bee43d7d68184e3073861b4",
-	"sidik_isi": "8baffdcce580a421ad3c98c8306ca86b5f2e7bce210547b0310fd3f88493d1b7",
-	"ukuran": 41783396,
-	"ukuran_isi": 56740648,
-	"versi": 61
+	"sidik": "6e4cee32d732047ab1d5babe75aa9520aeaf088cb271ccbba21bbde1eea3cfec",
+	"sidik_isi": "3c3890fbd13e8b135d1eeb29b4f9b89e19c0b24774f1373ffdbbfca2fb05aad4",
+	"ukuran": 41790882,
+	"ukuran_isi": 56747964,
+	"versi": 62
 }
