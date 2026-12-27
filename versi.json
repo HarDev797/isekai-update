@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-62.bin",
-	"catatan": "Papan nama Arena Hall dan Free City sekarang memakai huruf emas timbul bergaya petualangan.",
+	"berkas": "isi-63.bin",
+	"catatan": "Pelajaran tombol System, gerbang dungeon level 2, monster lebih sedikit di ruang yang sudah dibersihkan, film ucapan selamat setelah membeli kartu, dan misi sepatu.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "6e4cee32d732047ab1d5babe75aa9520aeaf088cb271ccbba21bbde1eea3cfec",
-	"sidik_isi": "3c3890fbd13e8b135d1eeb29b4f9b89e19c0b24774f1373ffdbbfca2fb05aad4",
-	"ukuran": 41790882,
-	"ukuran_isi": 56747964,
-	"versi": 62
+	"sidik": "319b3af528a0ac76c8ca3a885a3f55655227937d222d0190685e0d5faf5150e9",
+	"sidik_isi": "c4bf113d4f180f78f8d433e496d2f5d1a2dacdb0a11dc1db69027b4bc2191942",
+	"ukuran": 41802623,
+	"ukuran_isi": 56759724,
+	"versi": 63
 }
