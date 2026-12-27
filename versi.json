@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-64.bin",
-	"catatan": "Lapak sepatu dan senjata sudah buka di Free City! Beli Sepatu Usang (2 Gold) supaya tendanganmu bisa beruntun.",
+	"berkas": "isi-65.bin",
+	"catatan": "Free City lebih hidup: semua tokoh sekarang bergerak dan menyapa. Lapak berganti nama menjadi Armor & Senjata.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "0e68b15374cc308bc56505732327efe4500b332fbd7d4ac13544d62a6dcc8fac",
-	"sidik_isi": "9471b419b35e2d38b21cbbd8daf9ad205f706893833c9d5c757290712f646b56",
-	"ukuran": 59585469,
-	"ukuran_isi": 76031680,
-	"versi": 64
+	"sidik": "52aece168d939ac01c15627cfd18dd4e189be798fba0357975bcbdda35ce4acb",
+	"sidik_isi": "f612941af2eabb2ff8663db69584702a7b76ea4256119a67679cb6855bcf7f8d",
+	"ukuran": 59595762,
+	"ukuran_isi": 76042380,
+	"versi": 65
 }
