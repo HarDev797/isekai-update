@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-58.bin",
-	"catatan": "Bos Penjaga Batu baru: tikus raksasa dengan perisai batu berlambang tengkorak yang retak dan pecah saat ditendang.",
+	"berkas": "isi-59.bin",
+	"catatan": "Gold sekarang langka: peti harta berisi 10 Gold untuk membeli Kartu Petualang di Arena Hall. Roti bisa dibeli di alun-alun dan dimakan untuk memulihkan HP.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "9375f569728ab7f8d84203598b01d33219326e2cf3ede299d75d46edbecb30b7",
-	"sidik_isi": "3968db241c23802bff066074f747f58a6f8014eccf93ea7e87b016b29a5c3edb",
-	"ukuran": 41584425,
-	"ukuran_isi": 56538060,
-	"versi": 58
+	"sidik": "83b4e55e5f7b31b75f482aaa9f6db1a92e452bf3979176cc38bf317b11fe7ca7",
+	"sidik_isi": "6c1188292adbb6cb71fbf437575eef73198cc79abebf6a32ab3757f264287992",
+	"ukuran": 41591939,
+	"ukuran_isi": 56546576,
+	"versi": 59
 }
