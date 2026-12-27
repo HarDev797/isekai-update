@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-67.bin",
-	"catatan": "Toko Bardo pindah ke pinggir jalan berbendera dekat alun-alun, jalannya tetap terbuka",
+	"berkas": "isi-68.bin",
+	"catatan": "Gerbang masuk FREE CITY di ujung jalan jembatan, warnanya seperti Arena Hall",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "4bdb723d3dd6a566df5f457afee83608b112efc9f45c942052f5c02dadacd333",
-	"sidik_isi": "1a1a4ad7b9bc58a91a8379414e6654a062399270aee45f4748b97867dca1faa4",
-	"ukuran": 76169808,
-	"ukuran_isi": 94246440,
-	"versi": 67
+	"sidik": "b23877b2e6934cc2c591a7309d41b9e2030f68801c3ec2ff866d74ce2b4f17fd",
+	"sidik_isi": "07e5e4fe336fa9a77b433be8591b5f64f0065b49f65a8eb949b117f47bd40240",
+	"ukuran": 84245550,
+	"ukuran_isi": 105376784,
+	"versi": 68
 }
