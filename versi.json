@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-60.bin",
-	"catatan": "Kartu Petualang sekarang punya wujud dan tersimpan di layar System. Lencana pertama selalu Tendangan, kerikil terlihat jelas di jalan, dan pesan di depan batu lebih mudah dipahami.",
+	"berkas": "isi-61.bin",
+	"catatan": "Latihan awal sekarang wajib dan dibantu panah penunjuk. Tulisan di layar lebih singkat, dan latar System serta panel status lebih tembus pandang.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "86f6532c8a915b7cbecc5abdd4fbd5013117ad0105f42dca00503398f441043f",
-	"sidik_isi": "2cef4214b734cd8c50240ac1a2e5ac1324d5a59ecb96b0d4931cd58a9c1455e9",
-	"ukuran": 41774806,
-	"ukuran_isi": 56731324,
-	"versi": 60
+	"sidik": "147892ead3285b90170b483b056de4122762bcf52bee43d7d68184e3073861b4",
+	"sidik_isi": "8baffdcce580a421ad3c98c8306ca86b5f2e7bce210547b0310fd3f88493d1b7",
+	"ukuran": 41783396,
+	"ukuran_isi": 56740648,
+	"versi": 61
 }
