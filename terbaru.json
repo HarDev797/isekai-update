@@ -1,31 +1,37 @@
 {
-	"catatan": "Update berikutnya jauh lebih kecil: hanya bagian yang berubah yang diunduh",
+	"catatan": "Hutan di luar gerbang, parit mengelilingi kota, dan gerbang pindah ke dekat hutan",
 	"dasar_min": 16,
-	"isi_susunan": 123648,
+	"isi_susunan": 129660,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
 			"sidik": "7504c74de142187e557757c1df522c74b21626c372af2569da4c9468412e4dec",
-			"ukuran": 25799338,
-			"ukuran_isi": 41696434
+			"ukuran": 25799338.0,
+			"ukuran_isi": 41696434.0
 		},
 		{
 			"berkas": "kantong-69-2.bin",
 			"sidik": "962e9276df910e8c06554055f7e8ab75c3d55bd16f1f9df1d9923e0d0a7693de",
-			"ukuran": 36339296,
-			"ukuran_isi": 39347514
+			"ukuran": 36339296.0,
+			"ukuran_isi": 39347514.0
 		},
 		{
 			"berkas": "kantong-69-3.bin",
 			"sidik": "34eb0a5c4d79a1ef0eea18770da52ebb33024ab7f1e7c4ba061feb6b1ac29c61",
-			"ukuran": 22094739,
-			"ukuran_isi": 24265696
+			"ukuran": 22094739.0,
+			"ukuran_isi": 24265696.0
+		},
+		{
+			"berkas": "kantong-70-1.bin",
+			"sidik": "b9b6f09fd558961a409adb13ec77e4083da5ac8c8f156386a9d186b8ccc835b7",
+			"ukuran": 5940909,
+			"ukuran_isi": 5979570
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "8eb0c385670a52a089ad3e0ff70abacf2f32c713e24c0eb9532c6734bb99f025",
-	"sidik_susunan": "2f958b187784211532f5060c6e96033fcb89638834e62cb1b7527d9d7e9ce275",
-	"susunan": "susunan-69.bin",
-	"ukuran_isi": 105384668,
-	"versi": 69
+	"sidik_isi": "73f361138f7d51962bbc23fb275182a5ff76dbba67e2c6f3a74f24b57512fee0",
+	"sidik_susunan": "24d23f0dcae29ad1484ba8c19ed1fccc0844830b7277d987ff00da3c7d0d3e16",
+	"susunan": "susunan-70.bin",
+	"ukuran_isi": 109707048,
+	"versi": 70
 }
