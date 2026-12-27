@@ -1,7 +1,7 @@
 {
-	"catatan": "Hutan di luar gerbang, parit mengelilingi kota, dan gerbang pindah ke dekat hutan",
+	"catatan": "Prajurit Free City berpatroli di gerbang kota dan melawan kalau diserang",
 	"dasar_min": 16,
-	"isi_susunan": 129660,
+	"isi_susunan": 132656,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -24,14 +24,20 @@
 		{
 			"berkas": "kantong-70-1.bin",
 			"sidik": "b9b6f09fd558961a409adb13ec77e4083da5ac8c8f156386a9d186b8ccc835b7",
-			"ukuran": 5940909,
-			"ukuran_isi": 5979570
+			"ukuran": 5940909.0,
+			"ukuran_isi": 5979570.0
+		},
+		{
+			"berkas": "kantong-71-1.bin",
+			"sidik": "6bf96cc9fda6c99e90ad0dcceccfcf27a34091b5360f1622f301c97c968b57a0",
+			"ukuran": 16745328,
+			"ukuran_isi": 16802304
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "73f361138f7d51962bbc23fb275182a5ff76dbba67e2c6f3a74f24b57512fee0",
-	"sidik_susunan": "24d23f0dcae29ad1484ba8c19ed1fccc0844830b7277d987ff00da3c7d0d3e16",
-	"susunan": "susunan-70.bin",
-	"ukuran_isi": 109707048,
-	"versi": 70
+	"sidik_isi": "57ca3615596bb367e649ec9babd8c24c418cd4ee64defcd0231b61e74eb8f04e",
+	"sidik_susunan": "f2deadfa8f7c0b355750d0bd7f8e3ca0528b3d14dc49583885255e5437a5bbb7",
+	"susunan": "susunan-71.bin",
+	"ukuran_isi": 126424808,
+	"versi": 71
 }
