@@ -1,7 +1,7 @@
 {
-	"catatan": "Penduduk Free City berjalan keliling kota dan membeli roti, dan Bu Sari merawat kebunnya di pinggir kota",
+	"catatan": "Hewan hutan: kelinci, tikus, dan rusa hidup bebas di hutan Lembah Arunika: merumput, berlarian, berkejaran, dan kabur kalau didekati",
 	"dasar_min": 16,
-	"isi_susunan": 137564,
+	"isi_susunan": 141184,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -36,14 +36,20 @@
 		{
 			"berkas": "kantong-72-1.bin",
 			"sidik": "8016684c298664c61a625e8d5e8fef8802b72aca14daac24a3c9fa86fa7e4bf2",
-			"ukuran": 15556527,
-			"ukuran_isi": 15660334
+			"ukuran": 15556527.0,
+			"ukuran_isi": 15660334.0
+		},
+		{
+			"berkas": "kantong-73-1.bin",
+			"sidik": "4a8b451c47c3d28f34a46c3bd8911e74aa520727c1462aa15b9f18ec56f8e4f9",
+			"ukuran": 1102155,
+			"ukuran_isi": 1653210
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "c9cd4258e85026ff48594e5a5ef0bde0b1309503fb10d86d513cc516da3d66cf",
-	"sidik_susunan": "433dba26eb4f7f5c64d1145c349e96d9417e3cc8818943a933b3fadcfd7ca25b",
-	"susunan": "susunan-72.bin",
-	"ukuran_isi": 142001116,
-	"versi": 72
+	"sidik_isi": "f1d1f532f945264c793feda37548c0a75a6444a3ac9e21f43c482bed2c6bfca8",
+	"sidik_susunan": "7f6b10a2139f190dd5af656c9414ba5f644c0c8cd0e58b275ab14dc952338d8c",
+	"susunan": "susunan-73.bin",
+	"ukuran_isi": 143625356,
+	"versi": 73
 }
