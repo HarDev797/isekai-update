@@ -1,7 +1,7 @@
 {
-	"catatan": "Prajurit Free City berpatroli di gerbang kota dan melawan kalau diserang",
+	"catatan": "Penduduk Free City berjalan keliling kota dan membeli roti, dan Bu Sari merawat kebunnya di pinggir kota",
 	"dasar_min": 16,
-	"isi_susunan": 132656,
+	"isi_susunan": 137564,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -30,14 +30,20 @@
 		{
 			"berkas": "kantong-71-1.bin",
 			"sidik": "6bf96cc9fda6c99e90ad0dcceccfcf27a34091b5360f1622f301c97c968b57a0",
-			"ukuran": 16745328,
-			"ukuran_isi": 16802304
+			"ukuran": 16745328.0,
+			"ukuran_isi": 16802304.0
+		},
+		{
+			"berkas": "kantong-72-1.bin",
+			"sidik": "8016684c298664c61a625e8d5e8fef8802b72aca14daac24a3c9fa86fa7e4bf2",
+			"ukuran": 15556527,
+			"ukuran_isi": 15660334
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "57ca3615596bb367e649ec9babd8c24c418cd4ee64defcd0231b61e74eb8f04e",
-	"sidik_susunan": "f2deadfa8f7c0b355750d0bd7f8e3ca0528b3d14dc49583885255e5437a5bbb7",
-	"susunan": "susunan-71.bin",
-	"ukuran_isi": 126424808,
-	"versi": 71
+	"sidik_isi": "c9cd4258e85026ff48594e5a5ef0bde0b1309503fb10d86d513cc516da3d66cf",
+	"sidik_susunan": "433dba26eb4f7f5c64d1145c349e96d9417e3cc8818943a933b3fadcfd7ca25b",
+	"susunan": "susunan-72.bin",
+	"ukuran_isi": 142001116,
+	"versi": 72
 }
