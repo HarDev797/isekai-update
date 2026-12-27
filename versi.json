@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-63.bin",
-	"catatan": "Pelajaran tombol System, gerbang dungeon level 2, monster lebih sedikit di ruang yang sudah dibersihkan, film ucapan selamat setelah membeli kartu, dan misi sepatu.",
+	"berkas": "isi-64.bin",
+	"catatan": "Lapak sepatu dan senjata sudah buka di Free City! Beli Sepatu Usang (2 Gold) supaya tendanganmu bisa beruntun.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "319b3af528a0ac76c8ca3a885a3f55655227937d222d0190685e0d5faf5150e9",
-	"sidik_isi": "c4bf113d4f180f78f8d433e496d2f5d1a2dacdb0a11dc1db69027b4bc2191942",
-	"ukuran": 41802623,
-	"ukuran_isi": 56759724,
-	"versi": 63
+	"sidik": "0e68b15374cc308bc56505732327efe4500b332fbd7d4ac13544d62a6dcc8fac",
+	"sidik_isi": "9471b419b35e2d38b21cbbd8daf9ad205f706893833c9d5c757290712f646b56",
+	"ukuran": 59585469,
+	"ukuran_isi": 76031680,
+	"versi": 64
 }
