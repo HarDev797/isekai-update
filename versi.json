@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-59.bin",
-	"catatan": "Gold sekarang langka: peti harta berisi 10 Gold untuk membeli Kartu Petualang di Arena Hall. Roti bisa dibeli di alun-alun dan dimakan untuk memulihkan HP.",
+	"berkas": "isi-60.bin",
+	"catatan": "Kartu Petualang sekarang punya wujud dan tersimpan di layar System. Lencana pertama selalu Tendangan, kerikil terlihat jelas di jalan, dan pesan di depan batu lebih mudah dipahami.",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "83b4e55e5f7b31b75f482aaa9f6db1a92e452bf3979176cc38bf317b11fe7ca7",
-	"sidik_isi": "6c1188292adbb6cb71fbf437575eef73198cc79abebf6a32ab3757f264287992",
-	"ukuran": 41591939,
-	"ukuran_isi": 56546576,
-	"versi": 59
+	"sidik": "86f6532c8a915b7cbecc5abdd4fbd5013117ad0105f42dca00503398f441043f",
+	"sidik_isi": "2cef4214b734cd8c50240ac1a2e5ac1324d5a59ecb96b0d4931cd58a9c1455e9",
+	"ukuran": 41774806,
+	"ukuran_isi": 56731324,
+	"versi": 60
 }
