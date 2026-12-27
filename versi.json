@@ -1,11 +1,11 @@
 {
-	"berkas": "isi-65.bin",
-	"catatan": "Free City lebih hidup: semua tokoh sekarang bergerak dan menyapa. Lapak berganti nama menjadi Armor & Senjata.",
+	"berkas": "isi-66.bin",
+	"catatan": "Toko hewan Bardo di gang belakang lapak senjata, dan film pendek Raka menyelamatkan rubah yang menjadi Rekan Takdirnya",
 	"dasar_min": 16,
 	"mesin": "4.7.2",
-	"sidik": "52aece168d939ac01c15627cfd18dd4e189be798fba0357975bcbdda35ce4acb",
-	"sidik_isi": "f612941af2eabb2ff8663db69584702a7b76ea4256119a67679cb6855bcf7f8d",
-	"ukuran": 59595762,
-	"ukuran_isi": 76042380,
-	"versi": 65
+	"sidik": "fb50fb955a71ca6d404fdc0c475f10ffb440a28e4b34fcf4d2c2bd6b532f6bea",
+	"sidik_isi": "e33c89aae7690dc95540082245222d691c93b950b2bb2e590214a194cbd1948f",
+	"ukuran": 76169955,
+	"ukuran_isi": 94246632,
+	"versi": 66
 }
