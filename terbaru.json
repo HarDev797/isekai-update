@@ -1,7 +1,7 @@
 {
-	"catatan": "Arena PvP lebih ringkas: 250 meter.",
+	"catatan": "Misi baru: cari hewan warga yang hilang.",
 	"dasar_min": 16,
-	"isi_susunan": 153472,
+	"isi_susunan": 155764,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -84,14 +84,20 @@
 		{
 			"berkas": "kantong-80-1.bin",
 			"sidik": "75f5a2869b836599232a44039ff67ae96cebd57e28a7616df14214185940d80f",
-			"ukuran": 8639213,
-			"ukuran_isi": 8651951
+			"ukuran": 8639213.0,
+			"ukuran_isi": 8651951.0
+		},
+		{
+			"berkas": "kantong-81-1.bin",
+			"sidik": "0ec23f47bfdb7fd4a63d3e24b07185855244ae8b7a9da8ca83ad53cb73add2dc",
+			"ukuran": 702242,
+			"ukuran_isi": 1244096
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "f75839bce76d13f9e34c713b5172962d58dc5251799725ca29414a24bc87d3c9",
-	"sidik_susunan": "87d25451c750529d7230ecae8adc823ae964bc498baf080b99bd573e4f370caf",
-	"susunan": "susunan-80.bin",
-	"ukuran_isi": 157364764,
-	"versi": 80
+	"sidik_isi": "b556d9f5f536233b140359e5c054b95596045e145d213b57d9d04bed69bbc645",
+	"sidik_susunan": "c7430d524f78c0038c209756430ff472f9b1831102017dca2defff4b50f5fd13",
+	"susunan": "susunan-81.bin",
+	"ukuran_isi": 158526404,
+	"versi": 81
 }
