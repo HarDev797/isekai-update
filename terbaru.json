@@ -1,7 +1,7 @@
 {
-	"catatan": "Arena dan pertarungan: lantai arena rumput kalem, pilihan kamera dekat dan jauh, Serang hanya mengunci dalam 2 meter, bintang 1 lebih cepat hilang, lompat bisa menendang dan melempar",
+	"catatan": "Arena Rift baru dari Meshy dengan tugu biru dan merah, menara laser, pasukan tiga jalur, dan menang dengan menghancurkan tugu lawan; ornamen bercahaya; tendangan hanya mengunci dalam 2 meter",
 	"dasar_min": 16,
-	"isi_susunan": 143996,
+	"isi_susunan": 149100,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -54,14 +54,20 @@
 		{
 			"berkas": "kantong-75-1.bin",
 			"sidik": "e5f391cb2dde5513048c897d8a30bd40a79611397f1f48a8fa9c80167a8cf8b2",
-			"ukuran": 614650,
-			"ukuran_isi": 614626
+			"ukuran": 614650.0,
+			"ukuran_isi": 614626.0
+		},
+		{
+			"berkas": "kantong-76-1.bin",
+			"sidik": "40d059f63baa225ef5c739dc9777305690c7cbf5485016732171bbd8f1cf023b",
+			"ukuran": 13063473,
+			"ukuran_isi": 13828787
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "ca96b70cebbb9ce64a7eb6f65f32abb2bea4f45a67a8d410b45f85025d49d787",
-	"sidik_susunan": "ba0f8e7eb8ce5231e2336a21f912656fac543ff277cd15e017a12a7ad604f250",
-	"susunan": "susunan-75.bin",
-	"ukuran_isi": 143439944,
-	"versi": 75
+	"sidik_isi": "bfee366895622f3e9e8b7afa35f0be351fce8048e5e2dc847271ef400649d1af",
+	"sidik_susunan": "24ad3d3f7a903605deb9920ab50e9c03e7c997f6016c9af79e339b64384b5045",
+	"susunan": "susunan-76.bin",
+	"ukuran_isi": 156656540,
+	"versi": 76
 }
