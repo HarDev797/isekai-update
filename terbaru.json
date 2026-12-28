@@ -1,7 +1,7 @@
 {
-	"catatan": "Misi baru: cari hewan warga yang hilang.",
+	"catatan": "Papan Petualang: pilih arena atau misi di meja pendaftaran.",
 	"dasar_min": 16,
-	"isi_susunan": 155764,
+	"isi_susunan": 160148,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -90,14 +90,20 @@
 		{
 			"berkas": "kantong-81-1.bin",
 			"sidik": "0ec23f47bfdb7fd4a63d3e24b07185855244ae8b7a9da8ca83ad53cb73add2dc",
-			"ukuran": 702242,
-			"ukuran_isi": 1244096
+			"ukuran": 702242.0,
+			"ukuran_isi": 1244096.0
+		},
+		{
+			"berkas": "kantong-82-1.bin",
+			"sidik": "c5bc463e244ad2ac4c6f93e054c67344780aed1d04dcd63319c263083dc4b36a",
+			"ukuran": 549364,
+			"ukuran_isi": 561402
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "b556d9f5f536233b140359e5c054b95596045e145d213b57d9d04bed69bbc645",
-	"sidik_susunan": "c7430d524f78c0038c209756430ff472f9b1831102017dca2defff4b50f5fd13",
-	"susunan": "susunan-81.bin",
-	"ukuran_isi": 158526404,
-	"versi": 81
+	"sidik_isi": "2e37f2a6579df033364ee884913ffe57e6c33df2ffe8b689427e15a3e6e60682",
+	"sidik_susunan": "4cdac523f6fe57b9e6e3f0c14206fab97b620f62b032887344e7a9c87e67fdbd",
+	"susunan": "susunan-82.bin",
+	"ukuran_isi": 159031452,
+	"versi": 82
 }
