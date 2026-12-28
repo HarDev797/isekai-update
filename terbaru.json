@@ -1,7 +1,7 @@
 {
-	"catatan": "Hadiah baru: Gift. Menang PvP dapat 1 Gift, 100 Gift menjadi 1 Gold",
+	"catatan": "Arena PvP kini 300 meter, menara utama lebih mudah dihancurkan, pasukan ikut menyerangnya",
 	"dasar_min": 16,
-	"isi_susunan": 150964,
+	"isi_susunan": 152612,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -72,14 +72,20 @@
 		{
 			"berkas": "kantong-78-1.bin",
 			"sidik": "43603a5966ae544d70047e6b120ddfa7bf487589e7616f2cce520dffb03fef4a",
-			"ukuran": 132794,
-			"ukuran_isi": 132779
+			"ukuran": 132794.0,
+			"ukuran_isi": 132779.0
+		},
+		{
+			"berkas": "kantong-79-1.bin",
+			"sidik": "1f5e726c4a255a7ab3d135fc7212457f246e6e096d19075c12022ecf9a9f93c7",
+			"ukuran": 8709000,
+			"ukuran_isi": 8737062
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "3c4bf48f932e772dd60083e3ac9a256d056c17cb96ea6b9464e322f2ea65a3f7",
-	"sidik_susunan": "b6cc3b4bf5d013979c99e182f4a56d618f7e2cf2512d3c5f414beea4d8be622e",
-	"susunan": "susunan-78.bin",
-	"ukuran_isi": 157324748,
-	"versi": 78
+	"sidik_isi": "b61f9510cb58ba5abbc8f573c531f7191c6e0d7b0f2c9b39d25cd8da121e4463",
+	"sidik_susunan": "73d628150d640649b9a9fa198e26dcfa84d7da011ae60b8a3bf2dcb20e7e4ff3",
+	"susunan": "susunan-79.bin",
+	"ukuran_isi": 157401228,
+	"versi": 79
 }
