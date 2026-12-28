@@ -1,7 +1,7 @@
 {
-	"catatan": "Prajurit kota: gambar Bardo diperbaiki, lima prajurit lagi mengitari kota, dan menyerang prajurit membuat Raka jadi buronan",
+	"catatan": "Arena dan pertarungan: lantai arena rumput kalem, pilihan kamera dekat dan jauh, Serang hanya mengunci dalam 2 meter, bintang 1 lebih cepat hilang, lompat bisa menendang dan melempar",
 	"dasar_min": 16,
-	"isi_susunan": 143132,
+	"isi_susunan": 143996,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -48,14 +48,20 @@
 		{
 			"berkas": "kantong-74-1.bin",
 			"sidik": "2e347b24f98d7ed6745af1963da52ce57db47ad7d18474a0d0be0ccc3b2d2bec",
-			"ukuran": 80896,
-			"ukuran_isi": 88582
+			"ukuran": 80896.0,
+			"ukuran_isi": 88582.0
+		},
+		{
+			"berkas": "kantong-75-1.bin",
+			"sidik": "e5f391cb2dde5513048c897d8a30bd40a79611397f1f48a8fa9c80167a8cf8b2",
+			"ukuran": 614650,
+			"ukuran_isi": 614626
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "70798a9a64764d99338f165294fa0fb642bebadc7e2f3a37fc978c4b754714bb",
-	"sidik_susunan": "811a47a9806b01648d91a65240ad8a4c3cee7ea0058057959ad6d26c00d1dcd8",
-	"susunan": "susunan-74.bin",
-	"ukuran_isi": 143655976,
-	"versi": 74
+	"sidik_isi": "ca96b70cebbb9ce64a7eb6f65f32abb2bea4f45a67a8d410b45f85025d49d787",
+	"sidik_susunan": "ba0f8e7eb8ce5231e2336a21f912656fac543ff277cd15e017a12a7ad604f250",
+	"susunan": "susunan-75.bin",
+	"ukuran_isi": 143439944,
+	"versi": 75
 }
