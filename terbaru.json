@@ -1,7 +1,7 @@
 {
-	"catatan": "Arena Rift baru dari Meshy dengan tugu biru dan merah, menara laser, pasukan tiga jalur, dan menang dengan menghancurkan tugu lawan; ornamen bercahaya; tendangan hanya mengunci dalam 2 meter",
+	"catatan": "Arena PvP lebih luas, menara lebih kuat, dan kunci target 3 meter",
 	"dasar_min": 16,
-	"isi_susunan": 149100,
+	"isi_susunan": 150028,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -60,14 +60,20 @@
 		{
 			"berkas": "kantong-76-1.bin",
 			"sidik": "40d059f63baa225ef5c739dc9777305690c7cbf5485016732171bbd8f1cf023b",
-			"ukuran": 13063473,
-			"ukuran_isi": 13828787
+			"ukuran": 13063473.0,
+			"ukuran_isi": 13828787.0
+		},
+		{
+			"berkas": "kantong-77-1.bin",
+			"sidik": "a3a8f017d83f2093db5738cd01f3369aa40900d122f793d539cb129a5497f5a7",
+			"ukuran": 8644075,
+			"ukuran_isi": 8660096
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "bfee366895622f3e9e8b7afa35f0be351fce8048e5e2dc847271ef400649d1af",
-	"sidik_susunan": "24ad3d3f7a903605deb9920ab50e9c03e7c997f6016c9af79e339b64384b5045",
-	"susunan": "susunan-76.bin",
-	"ukuran_isi": 156656540,
-	"versi": 76
+	"sidik_isi": "a52b234e77ae21df302b32be0a2c6f2a70875245e608af43d5cc1de59eeac85d",
+	"sidik_susunan": "5e970c994e2ad585113afb839373d79e0235572fd24aec7440dfff9b13ff1c66",
+	"susunan": "susunan-77.bin",
+	"ukuran_isi": 157323068,
+	"versi": 77
 }
