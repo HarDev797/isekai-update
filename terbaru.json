@@ -1,7 +1,7 @@
 {
-	"catatan": "Tombol Serang lebih cepat menjawab. Hindar tidak berisik lagi saat SP habis.",
+	"catatan": "Pisau Saku 3 Gift di lapak, Latihan Jurus dengan Gift di meja pendaftaran, dan indikator Gift yang bersinar",
 	"dasar_min": 16,
-	"isi_susunan": 164368,
+	"isi_susunan": 167720,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -114,14 +114,20 @@
 		{
 			"berkas": "kantong-85-1.bin",
 			"sidik": "7e44669115608684b2d9107e693dab223d65591140438b42391ed760213e7f67",
-			"ukuran": 64259,
-			"ukuran_isi": 64249
+			"ukuran": 64259.0,
+			"ukuran_isi": 64249.0
+		},
+		{
+			"berkas": "kantong-86-1.bin",
+			"sidik": "31ca706fbbb9e997c94759c865a5e3657989791a2907831a80748c8af3595e12",
+			"ukuran": 401185,
+			"ukuran_isi": 414155
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "2b9ab19c9dd40d99cb504bd52d6d3a092d2a44824af78a18f5efc4fb8a9e8429",
-	"sidik_susunan": "588b8e3a3746cde28d0a3c03894e38600b9d6e3e0ea5d9e6bbac34dbb4c88f71",
-	"susunan": "susunan-85.bin",
-	"ukuran_isi": 159496704,
-	"versi": 85
+	"sidik_isi": "54f8fc2acb9e50adb9deec1da09097905e2a4066269f5771bb4560fadc58f9e6",
+	"sidik_susunan": "2bd25ed4a0d3facc16191b431120b1114c7c583621d85b4c66ec0a81621cf52d",
+	"susunan": "susunan-86.bin",
+	"ukuran_isi": 159761636,
+	"versi": 86
 }
