@@ -1,7 +1,7 @@
 {
-	"catatan": "Misi baru: Cari Buronan. Hewan hilang dibawa ke meja pendaftaran.",
+	"catatan": "Tombol Serang lebih cepat menjawab. Hindar tidak berisik lagi saat SP habis.",
 	"dasar_min": 16,
-	"isi_susunan": 164080,
+	"isi_susunan": 164368,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -108,14 +108,20 @@
 		{
 			"berkas": "kantong-84-1.bin",
 			"sidik": "7fa2ad4cb3b6269ce9f50876cedd576255ea75c0ca48d18724310b8530290fbe",
-			"ukuran": 638160,
-			"ukuran_isi": 650567
+			"ukuran": 638160.0,
+			"ukuran_isi": 650567.0
+		},
+		{
+			"berkas": "kantong-85-1.bin",
+			"sidik": "7e44669115608684b2d9107e693dab223d65591140438b42391ed760213e7f67",
+			"ukuran": 64259,
+			"ukuran_isi": 64249
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "a75fc7bd346cdddf9d97ae2ee742886730b9910119e0caed2fd64dd837bc41f8",
-	"sidik_susunan": "4c6c4edd8dd22e9e85738b965ece80a1f16b157330d24e4b2a272906b6741f0c",
-	"susunan": "susunan-84.bin",
-	"ukuran_isi": 159496512,
-	"versi": 84
+	"sidik_isi": "2b9ab19c9dd40d99cb504bd52d6d3a092d2a44824af78a18f5efc4fb8a9e8429",
+	"sidik_susunan": "588b8e3a3746cde28d0a3c03894e38600b9d6e3e0ea5d9e6bbac34dbb4c88f71",
+	"susunan": "susunan-85.bin",
+	"ukuran_isi": 159496704,
+	"versi": 85
 }
