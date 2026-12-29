@@ -1,7 +1,7 @@
 {
-	"catatan": "Pisau Saku 3 Gift di lapak, Latihan Jurus dengan Gift di meja pendaftaran, dan indikator Gift yang bersinar",
+	"catatan": "Jurus baru sekarang cukup 1 Gift di Latihan Jurus",
 	"dasar_min": 16,
-	"isi_susunan": 167720,
+	"isi_susunan": 167864,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -120,14 +120,20 @@
 		{
 			"berkas": "kantong-86-1.bin",
 			"sidik": "31ca706fbbb9e997c94759c865a5e3657989791a2907831a80748c8af3595e12",
-			"ukuran": 401185,
-			"ukuran_isi": 414155
+			"ukuran": 401185.0,
+			"ukuran_isi": 414155.0
+		},
+		{
+			"berkas": "kantong-87-1.bin",
+			"sidik": "c737475f384f3f0709779269ec70e0450131c7bbd20294c058a9095ca0e4ebd9",
+			"ukuran": 3816,
+			"ukuran_isi": 3806
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "54f8fc2acb9e50adb9deec1da09097905e2a4066269f5771bb4560fadc58f9e6",
-	"sidik_susunan": "2bd25ed4a0d3facc16191b431120b1114c7c583621d85b4c66ec0a81621cf52d",
-	"susunan": "susunan-86.bin",
+	"sidik_isi": "6446a32866688e71df3b56e0f9e0bb198377153c6152850841446e99a813224f",
+	"sidik_susunan": "e4b4403ea00c549c404f7af376f6fcf939dfe66c5af34707b4c9ae9967948a59",
+	"susunan": "susunan-87.bin",
 	"ukuran_isi": 159761636,
-	"versi": 86
+	"versi": 87
 }
