@@ -1,7 +1,7 @@
 {
-	"catatan": "Jurus baru sekarang cukup 1 Gift di Latihan Jurus",
+	"catatan": "Bagi Kekuatan Raka ke rubah lewat System, dan rubah berubah menjadi Rubah Berjubah",
 	"dasar_min": 16,
-	"isi_susunan": 167864,
+	"isi_susunan": 169520,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -126,14 +126,20 @@
 		{
 			"berkas": "kantong-87-1.bin",
 			"sidik": "c737475f384f3f0709779269ec70e0450131c7bbd20294c058a9095ca0e4ebd9",
-			"ukuran": 3816,
-			"ukuran_isi": 3806
+			"ukuran": 3816.0,
+			"ukuran_isi": 3806.0
+		},
+		{
+			"berkas": "kantong-88-1.bin",
+			"sidik": "8871d9b22c09f799883fba9f45bb4e2f2d1d792497cb7122c51e9b64392dad61",
+			"ukuran": 194506,
+			"ukuran_isi": 204936
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "6446a32866688e71df3b56e0f9e0bb198377153c6152850841446e99a813224f",
-	"sidik_susunan": "e4b4403ea00c549c404f7af376f6fcf939dfe66c5af34707b4c9ae9967948a59",
-	"susunan": "susunan-87.bin",
-	"ukuran_isi": 159761636,
-	"versi": 87
+	"sidik_isi": "11cbe37ed97a12a366fb00667bd111cdf7f0b40a8211cb622df2c1f4302953bf",
+	"sidik_susunan": "b99165b4b60ee5da029d2702399c0f83e700dd8b7ab4ac78d9c583ff23e904c9",
+	"susunan": "susunan-88.bin",
+	"ukuran_isi": 159877068,
+	"versi": 88
 }
