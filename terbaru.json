@@ -1,7 +1,7 @@
 {
-	"catatan": "Bagi Kekuatan Raka ke rubah lewat System, dan rubah berubah menjadi Rubah Berjubah",
+	"catatan": "Semua jurus terbuka sesudah bos pertama, petunjuk membagi kekuatan ke rubah, misi Pisau Saku, dan Rubah Berjubah ikut bertarung",
 	"dasar_min": 16,
-	"isi_susunan": 169520,
+	"isi_susunan": 171740,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -132,14 +132,20 @@
 		{
 			"berkas": "kantong-88-1.bin",
 			"sidik": "8871d9b22c09f799883fba9f45bb4e2f2d1d792497cb7122c51e9b64392dad61",
-			"ukuran": 194506,
-			"ukuran_isi": 204936
+			"ukuran": 194506.0,
+			"ukuran_isi": 204936.0
+		},
+		{
+			"berkas": "kantong-89-1.bin",
+			"sidik": "9c329b377dcccb45a0401004eb96e7351c00a25e83974e7dcea561a6657f37d3",
+			"ukuran": 199644,
+			"ukuran_isi": 211942
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "11cbe37ed97a12a366fb00667bd111cdf7f0b40a8211cb622df2c1f4302953bf",
-	"sidik_susunan": "b99165b4b60ee5da029d2702399c0f83e700dd8b7ab4ac78d9c583ff23e904c9",
-	"susunan": "susunan-88.bin",
-	"ukuran_isi": 159877068,
-	"versi": 88
+	"sidik_isi": "ab0d9b94a19afa08cadef4214b42bbb98e3aaf0c30c40dd31f3e1eb3d5ef3c2e",
+	"sidik_susunan": "b9b5b2c391c7b47d7e40d3c3d928a7800ac6c31f584e4f008b08f6e0c8696c9b",
+	"susunan": "susunan-89.bin",
+	"ukuran_isi": 159893408,
+	"versi": 89
 }
