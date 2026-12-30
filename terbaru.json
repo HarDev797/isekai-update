@@ -1,7 +1,7 @@
 {
-	"catatan": "Semua jurus terbuka sesudah bos pertama, petunjuk membagi kekuatan ke rubah, misi Pisau Saku, dan Rubah Berjubah ikut bertarung",
+	"catatan": "Raka lari lebih kencang, tujuan permainan dijelaskan sejak awal, menang arena 5 Gift, sepatu dan pisau 1 Gift, senjata besar dengan Gift, dan Rekan Takdir menunjukkan jalan",
 	"dasar_min": 16,
-	"isi_susunan": 171740,
+	"isi_susunan": 174900,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -138,14 +138,20 @@
 		{
 			"berkas": "kantong-89-1.bin",
 			"sidik": "9c329b377dcccb45a0401004eb96e7351c00a25e83974e7dcea561a6657f37d3",
-			"ukuran": 199644,
-			"ukuran_isi": 211942
+			"ukuran": 199644.0,
+			"ukuran_isi": 211942.0
+		},
+		{
+			"berkas": "kantong-90-1.bin",
+			"sidik": "9c481af601cf6566581ea2cff51579f337e230030a9eaac7720551075b28ae34",
+			"ukuran": 419037,
+			"ukuran_isi": 431775
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "ab0d9b94a19afa08cadef4214b42bbb98e3aaf0c30c40dd31f3e1eb3d5ef3c2e",
-	"sidik_susunan": "b9b5b2c391c7b47d7e40d3c3d928a7800ac6c31f584e4f008b08f6e0c8696c9b",
-	"susunan": "susunan-89.bin",
-	"ukuran_isi": 159893408,
-	"versi": 89
+	"sidik_isi": "5cd14387e1ba035ebc271ea7c0dde53f42ea36332308a1a16d18aca85cdf6171",
+	"sidik_susunan": "94e7d4c96063d44c645e4dbe78543c1749640c36f15b512c725484d69e1e5e55",
+	"susunan": "susunan-90.bin",
+	"ukuran_isi": 160068812,
+	"versi": 90
 }
