@@ -1,7 +1,7 @@
 {
-	"catatan": "Dungeon level 3: Gua Kristal! Segi enam di angka level terisi tiap misi. Sepatu, pisau, dan Rekan Takdir membawamu ke level 3. Permainan berhenti saat ada petunjuk.",
+	"catatan": "Bos level 3: Ratu Laba-laba dengan panah dan jaring",
 	"dasar_min": 16,
-	"isi_susunan": 185352,
+	"isi_susunan": 189848,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -156,14 +156,20 @@
 		{
 			"berkas": "kantong-92-1.bin",
 			"sidik": "20112dc1b52cc5af996d03fb14fc6bf09d8c9181e6680e5bf5a40e275ed4c37f",
-			"ukuran": 3338940,
-			"ukuran_isi": 3365277
+			"ukuran": 3338940.0,
+			"ukuran_isi": 3365277.0
+		},
+		{
+			"berkas": "kantong-93-1.bin",
+			"sidik": "568be85edfe2b99fc4b43c73358fc083f21ca2c92cd502dfd3ef17579b03cf40",
+			"ukuran": 13572728,
+			"ukuran_isi": 16225738
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "48b8a3589385197e7f7d0da4155af21df52c132a5fa50178c9e82af940dfcee9",
-	"sidik_susunan": "32c783dc74a283a0d42c3267f6256d68ec2427901b3bbc705263277785e42bf9",
-	"susunan": "susunan-92.bin",
-	"ukuran_isi": 163715848,
-	"versi": 92
+	"sidik_isi": "5f6f7869c19c3c3f0b7935938a0861bc4dcb5e8af522ad6c46a59a2f184d9f11",
+	"sidik_susunan": "6ab0a500fa7b54bbaadbf01c4b1ec7b84bec087e5a4a6dbf6c8c2a56cbe38103",
+	"susunan": "susunan-93.bin",
+	"ukuran_isi": 177031272,
+	"versi": 93
 }
