@@ -1,7 +1,7 @@
 {
-	"catatan": "Golok, pedang, dan zirah baru mulai 7 Gift; penjelasan kartu dan transfer kekuatan",
+	"catatan": "Dungeon level 3: Gua Kristal! Segi enam di angka level terisi tiap misi. Sepatu, pisau, dan Rekan Takdir membawamu ke level 3. Permainan berhenti saat ada petunjuk.",
 	"dasar_min": 16,
-	"isi_susunan": 179196,
+	"isi_susunan": 185352,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -150,14 +150,20 @@
 		{
 			"berkas": "kantong-91-1.bin",
 			"sidik": "019506e8f5d460a04efef16ad16494b2be3207e8a85ba2583c8dedae8b5e0080",
-			"ukuran": 692929,
-			"ukuran_isi": 715243
+			"ukuran": 692929.0,
+			"ukuran_isi": 715243.0
+		},
+		{
+			"berkas": "kantong-92-1.bin",
+			"sidik": "20112dc1b52cc5af996d03fb14fc6bf09d8c9181e6680e5bf5a40e275ed4c37f",
+			"ukuran": 3338940,
+			"ukuran_isi": 3365277
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "d7a88e98971198f86df7af7e96363a7282682c4ca3f4b7971d1e52e317ca6330",
-	"sidik_susunan": "a7e3e4721ad611d3d83c2d2dbc44b65e41bade4875d760c03c1737a98d88a336",
-	"susunan": "susunan-91.bin",
-	"ukuran_isi": 160645384,
-	"versi": 91
+	"sidik_isi": "48b8a3589385197e7f7d0da4155af21df52c132a5fa50178c9e82af940dfcee9",
+	"sidik_susunan": "32c783dc74a283a0d42c3267f6256d68ec2427901b3bbc705263277785e42bf9",
+	"susunan": "susunan-92.bin",
+	"ukuran_isi": 163715848,
+	"versi": 92
 }
