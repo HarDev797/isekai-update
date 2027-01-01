@@ -1,7 +1,7 @@
 {
-	"catatan": "Bos level 3: Ratu Laba-laba dengan panah dan jaring",
+	"catatan": "Tiga kekuatan baru Rekan Takdir: Perisai Angin, Pusaran Angin, dan Angin Penyelamat",
 	"dasar_min": 16,
-	"isi_susunan": 189848,
+	"isi_susunan": 191224,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -162,14 +162,20 @@
 		{
 			"berkas": "kantong-93-1.bin",
 			"sidik": "568be85edfe2b99fc4b43c73358fc083f21ca2c92cd502dfd3ef17579b03cf40",
-			"ukuran": 13572728,
-			"ukuran_isi": 16225738
+			"ukuran": 13572728.0,
+			"ukuran_isi": 16225738.0
+		},
+		{
+			"berkas": "kantong-94-1.bin",
+			"sidik": "c850e8d3bb6e4a1034bd3cc493867e84328e4ac123c03e5317325e33417dd63e",
+			"ukuran": 121626,
+			"ukuran_isi": 135942
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "5f6f7869c19c3c3f0b7935938a0861bc4dcb5e8af522ad6c46a59a2f184d9f11",
-	"sidik_susunan": "6ab0a500fa7b54bbaadbf01c4b1ec7b84bec087e5a4a6dbf6c8c2a56cbe38103",
-	"susunan": "susunan-93.bin",
-	"ukuran_isi": 177031272,
-	"versi": 93
+	"sidik_isi": "615c8f65d5012937add6bfb02eb30200d971fed5839dd549ecd4de255c2dd93a",
+	"sidik_susunan": "ce060a26703d43d3b3414d399314a5a50b891b11e7bfaa7522e415cf385b79f3",
+	"susunan": "susunan-94.bin",
+	"ukuran_isi": 177048320,
+	"versi": 94
 }
