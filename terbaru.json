@@ -1,7 +1,7 @@
 {
-	"catatan": "Tiga kekuatan baru Rekan Takdir: Perisai Angin, Pusaran Angin, dan Angin Penyelamat",
+	"catatan": "Level Rekan Takdir di kartu System, dan musuh terseret angin saat diserang rubahmu",
 	"dasar_min": 16,
-	"isi_susunan": 191224,
+	"isi_susunan": 192448,
 	"kantong": [
 		{
 			"berkas": "kantong-69-1.bin",
@@ -168,14 +168,20 @@
 		{
 			"berkas": "kantong-94-1.bin",
 			"sidik": "c850e8d3bb6e4a1034bd3cc493867e84328e4ac123c03e5317325e33417dd63e",
-			"ukuran": 121626,
-			"ukuran_isi": 135942
+			"ukuran": 121626.0,
+			"ukuran_isi": 135942.0
+		},
+		{
+			"berkas": "kantong-95-1.bin",
+			"sidik": "8d1cf7268b1933e90ece014460262a8fda4239405adeb2370d0ea4954fd8d858",
+			"ukuran": 104112,
+			"ukuran_isi": 115404
 		}
 	],
 	"mesin": "4.7.2",
-	"sidik_isi": "615c8f65d5012937add6bfb02eb30200d971fed5839dd549ecd4de255c2dd93a",
-	"sidik_susunan": "ce060a26703d43d3b3414d399314a5a50b891b11e7bfaa7522e415cf385b79f3",
-	"susunan": "susunan-94.bin",
-	"ukuran_isi": 177048320,
-	"versi": 94
+	"sidik_isi": "b4eb2f9d3ddc31ee11237b039fcfe7121cebf1887e87428778a25e651301d843",
+	"sidik_susunan": "254301b3ea296fc1eda60ac2c0b38f8c32e66b0cd7d962ebb866adcc65d183c4",
+	"susunan": "susunan-95.bin",
+	"ukuran_isi": 177055096,
+	"versi": 95
 }
